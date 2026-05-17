@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://v2jkp6s66pjh"]
+
+[ext_resource type="Texture2D" uid="uid://b4o8u6kv3v5hp" path="res://assets/planets/planet_01.png" id="1_invnv"]
+[ext_resource type="Script" uid="uid://bfbcrnkupfcaj" path="res://scenes/planet/planet.gd" id="1_q7o7h"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q7o7h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_invnv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_25nq4"]
+radius = 33.37664
+
+[node name="Planet" type="StaticBody2D" unique_id=273372396]
+scale = Vector2(3.3, 3.3)
+script = ExtResource("1_q7o7h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1672590709]
+sprite_frames = SubResource("SpriteFrames_q7o7h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=12549017]
+shape = SubResource("CircleShape2D_25nq4")

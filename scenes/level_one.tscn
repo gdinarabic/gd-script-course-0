@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cie5e1hjdj072"]
+
+[ext_resource type="PackedScene" uid="uid://chi4y57jk3vgs" path="res://scenes/background/background.tscn" id="1_cd1xg"]
+[ext_resource type="PackedScene" uid="uid://v2jkp6s66pjh" path="res://scenes/planet/planet.tscn" id="2_t18mc"]
+
+[node name="LevelOne" type="Node2D" unique_id=1041370065]
+
+[node name="Parallax2D" parent="." unique_id=1778699600 instance=ExtResource("1_cd1xg")]
+
+[node name="StaticBody2D" parent="." unique_id=273372396 instance=ExtResource("2_t18mc")]
+position = Vector2(119, 424)

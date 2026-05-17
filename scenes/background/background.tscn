@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://chi4y57jk3vgs"]
+
+[ext_resource type="Texture2D" uid="uid://dfy8qpb7bt0go" path="res://assets/backgrounds/stars_texture.png" id="1_iheb5"]
+[ext_resource type="Script" uid="uid://38is3dgx6pj2" path="res://scenes/background/background.gd" id="1_pesyb"]
+
+[node name="Background" type="Parallax2D" unique_id=1778699600]
+repeat_size = Vector2(0, 410)
+script = ExtResource("1_pesyb")
+
+[node name="StarsTexture" type="Sprite2D" parent="." unique_id=1350355186]
+position = Vector2(409, 410)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_iheb5")
